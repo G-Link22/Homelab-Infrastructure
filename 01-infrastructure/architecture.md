@@ -7,28 +7,37 @@ Single-node Proxmox VE host on the home LAN. One Ubuntu Server VM handles WireGu
 ## Diagram
 
 ```
-                    Internet
-                       │
-                  ┌────┴────┐
-                  │  Router  │  192.168.1.1
-                  └────┬────┘
-                       │
-                  ┌────┴────┐
-                  │  Switch  │
-                  └────┬────┘
-                       │
-                  ┌────┴────────────────────┐
-                  │  Dell OptiPlex 3080     │  192.168.1.2
-                  │  Proxmox VE 9.1.1       │
-                  │                         │
-                  │  ┌───────────────────┐  │
-                  │  │ VM 102            │  │
-                  │  │ Ubuntu Server     │  │
-                  │  │ WireGuard         │  │
-                  │  └───────────────────┘  │
-                  │                         │
-                  │  [future VMs]           │
-                  └─────────────────────────┘   
+                    ┌──────────┐
+                    │ Internet │
+                    └────┬─────┘
+                         │
+                    ┌────┴─────┐
+                    │  Router   │  192.168.1.1
+                    └────┬─────┘
+                         │
+              ┌──────────┴──────────┐
+              │                     │
+              ▼                     ▼
+     ┌────────────────┐    ┌────────────────┐
+     │  Other devices │    │   Proxmox VE   │  192.168.1.2
+     │  (laptops, etc)│    │   9.1.1        │
+     └────────────────┘    │                │
+                           │  ┌──────────┐  │
+                           │  │ VM 102   │  │
+                           │  │ Ubuntu   │◄─┼──────── WireGuard tunnel
+                           │  │ WireGuard│  │            (10.10.10.0/24)
+                           │  └──────────┘  │
+                           │                │
+                           │  ┌ ─ ─ ─ ─ ┐  │
+                           │  │ future   │  │
+                           │  │ VMs      │  │
+                           │  └ ─ ─ ─ ─ ┘  │
+                           └────────────────┘
+
+                    ┌──────────────┐
+                    │ Remote device│
+                    │ (laptop, etc)│
+                    └──────────────┘   
 ```
 
 ## Design Decisions
