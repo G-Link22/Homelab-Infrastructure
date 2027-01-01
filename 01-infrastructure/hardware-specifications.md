@@ -5,7 +5,7 @@
 | System | Dell OptiPlex 3080 Micro |
 | CPU | Intel Core i3-10105T |
 | RAM | 16 GB DDR4 |
-| Storage | 2 TB 2.5" SATA SSD |
+| Storage | 2 TB SSD |
 | Power | 65 W power supply |
 
 ## Notes
