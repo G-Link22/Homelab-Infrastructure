@@ -24,14 +24,15 @@ Single-node Proxmox VE host on the home LAN. One Ubuntu Server VM handles WireGu
      └────────────────┘    │                │
                            │  ┌──────────┐  │
                            │  │ VM 102   │  │
-                           │  │ Ubuntu   │◄─┼──────── WireGuard tunnel
-                           │  │ WireGuard│  │            (10.10.10.0/24)
+                           │  │ Ubuntu   │◄────────── WireGuard tunnel
+                           │  │ Server   │  │            (10.10.10.0/24)
+                           │  │          │  │
                            │  └──────────┘  │
                            │                │
-                           │  ┌ ─ ─ ─ ─ ┐  │
+                           │  ┌ ─ ─ ─ ─ ┐   │
                            │  │ future   │  │
                            │  │ VMs      │  │
-                           │  └ ─ ─ ─ ─ ┘  │
+                           │  └ ─ ─ ─ ─ ┘   │
                            └────────────────┘
 
                     ┌──────────────┐
