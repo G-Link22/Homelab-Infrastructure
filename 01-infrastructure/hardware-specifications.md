@@ -8,6 +8,10 @@
 | Storage | 2 TB SSD |
 | Power | 65 W power supply |
 
+
+![Proxmox Node Summary](../screenshots/proxmox/node--summary.png)   
+
+
 ## Notes
 
 - The i3-10105T is a 35 W part, so the whole box idles around 20–30 W. It's been running 24/7 since setup and the electricity cost is negligible.
