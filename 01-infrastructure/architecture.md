@@ -30,8 +30,8 @@ Single-node Proxmox VE host on the home LAN. One Ubuntu Server VM handles WireGu
                            │  └──────────┘  │
                            │                │
                            │  ┌ ─ ─ ─ ─ ┐   │
-                           │  │ future   │  │
-                           │  │ VMs      │  │
+                           │  │ Other   │   │
+                           │  │ VMs     │   │
                            │  └ ─ ─ ─ ─ ┘   │
                            └────────────────┘
 
@@ -46,7 +46,7 @@ Single-node Proxmox VE host on the home LAN. One Ubuntu Server VM handles WireGu
 - **Proxmox over VMware/Hyper-V:** open-source, Linux-based, supports both KVM and LXC, no licensing cost.
 - **Single node:** cost and space constraints. A second node for clustering is a future project.
 - **Flat network, no VLANs:** one NIC, unmanaged switch. VLANs require a managed switch, which is on the future list.
-- **WireGuard over port forwarding:** keeps services off the public internet. Only the WireGuard tunnel is exposed.
+- **WireGuard over per-service port forwarding:** only one port is exposed (the tunnel). Once connected, the remote device reaches all VMs directly without exposing additional ports, reducing the attack surface.
 
 ## Future Direction
 
