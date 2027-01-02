@@ -11,4 +11,4 @@
 
 Only VM 102 runs at all times — it's the WireGuard endpoint I use to reach the lab remotely. The others are started on demand when I'm working on them.
 
-Total allocated across all six is ~27 GB RAM, which exceeds the 16 GB physical. I don't run them all at once.   
+Total allocated across all six is ~27 GB RAM, which exceeds the 16 GB capacity. I don't run them all at once.   
