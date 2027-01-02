@@ -49,4 +49,6 @@ ping 10.10.10.1    # tunnel is up
 ping 192.168.1.2   # NAT is working, can reach Proxmox
 ```
 
+![WireGuard Connection Verification](../screenshots/wireguard/wg-verify.png)   
+
 That's the whole build. Once it's up, I don't touch it unless I add a peer.   
